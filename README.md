@@ -1,8 +1,10 @@
-# technical-paper
-A workspace for drafting and developing a technical paper.
+# NVIDIA vs AMD GPU architecture, layer by layer
 
-## Paper
+A Medium-style technical paper comparing NVIDIA B200 and AMD MI355X across thirteen layers, from silicon to software.
 
-[Read the technical-paper draft](paper.md)
+**Read the paper:** https://pskmattegunta.github.io/technical-paper/
 
-[View the supplied source PDF](papers/NVIDIA_vs_AMD_GPU_architecture_layer_by_layer.pdf)
+- [Open the HTML paper](https://pskmattegunta.github.io/technical-paper/)
+- [HTML source](index.html)
+- [Markdown draft](paper.md)
+- [PDF](papers/NVIDIA_vs_AMD_GPU_architecture_layer_by_layer.pdf)
